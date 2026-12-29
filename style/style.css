@@ -1,0 +1,655 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: 'Myriad Pro';
+    src: url('../assets/fonts/MyriadPro-Regular.OTF');
+}
+
+@font-face {
+    font-family: 'Gilroy';
+    src: url('../assets/fonts/Gilroy-Medium.ttf');
+}
+
+@font-face {
+    font-family: 'Tavolga';
+    src: url('../assets/fonts/Tavolgafree.ttf');
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header {
+    background-color: #eba8b1;
+    padding: 38px 30px 25px 30px;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+
+
+.menu-items {
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu-item {
+    text-decoration: none;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-family: "Gilroy", sans-serif;
+    color: rgb(119, 11, 29);
+    border-bottom: 2px solid transparent;
+    padding-bottom: 2px;
+    transition: 0.3s;
+}
+
+.menu-item:hover {
+    border-bottom: 2px solid rgb(119, 11, 29);
+    transition: border-bottom 0.3s;
+}
+
+.menu-list {
+    justify-content: space-between;
+    display: flex;
+    width: 315px;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+}
+
+.number {
+    font-size: 16px;
+    font-family: "Myriad Pro", sans-serif;
+    color: rgb(255, 255, 255);
+}
+
+.main {
+    padding: 130px 15px 110px 15px;
+    background-color: #eba8b1;
+}
+
+.main__container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.main-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-text h1 {
+    font-size: 55px;
+    font-family: "Tavolga", sans-serif;
+    color: rgb(255, 255, 255);
+    line-height: 1;
+    width: 603px;
+}
+
+.main-text span {
+    margin-top: 60px;
+    margin-bottom: 80px;
+    width: 344px;
+    font-size: 18px;
+    font-family: "Myriad Pro", sans-serif;
+    color: rgb(255, 255, 255);
+    line-height: 1.2;
+}
+
+.button {
+    font-size: 18px;
+    font-family: "Gilroy", sans-serif;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    padding: 20px 45px;
+    border: none;
+    border-radius: 50px;
+    background-image: -moz-linear-gradient(90deg, rgb(113, 8, 30) 0%, rgb(215, 72, 92) 100%);
+    background-image: -webkit-linear-gradient(90deg, rgb(113, 8, 30) 0%, rgb(215, 72, 92) 100%);
+    background-image: -ms-linear-gradient(90deg, rgb(113, 8, 30) 0%, rgb(215, 72, 92) 100%);
+    transition: 0.5s;
+}
+
+.button:hover {
+    box-shadow: 0 5px 9px 1px rgba(130, 19, 40, 0.5);
+    transition: box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.main-image {
+   display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.main-image img {
+    position: relative;
+    z-index: 1;
+}
+
+
+
+.main-image::before,
+.main-image::after {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 1px solid #770b1d;
+    animation: pulse 3s infinite ease;
+
+}
+
+.main-image::after {
+    animation-delay: 1s;
+}
+
+
+@keyframes pulse {
+    from {
+        transform: scale(.7);
+        opacity: 1;
+    }
+    to{
+        transform: scale(3);
+        opacity: 0;
+    }
+}
+
+
+
+
+.main-image img {
+    width: 100%;
+}
+
+.features {
+    padding: 125px 15px 120px 15px;
+    background-color: #ffefef;
+}
+
+.features__container {
+
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.features-main {
+    display: flex;
+}
+
+.features-text {
+    width: 505px;
+}
+
+.features-text h1 {
+    width: 505px;
+    margin-bottom: 61px;
+    font-size: 45px;
+    font-family: "Myriad Pro", sans-serif;
+    color: rgb(51, 25, 7);
+    line-height: 1.2;
+
+}
+
+.features-texts {
+    margin-bottom: 88px;
+    width: 430px;
+    font-size: 18px;
+    font-family: "Myriad Pro", sans-serif;
+    color: rgb(51, 25, 7);
+}
+
+.features-image {
+    margin-left: 181px;
+}
+
+.features-image img {
+    width: 100%;
+}
+
+.advantage {
+
+    justify-content: space-between;
+    padding-bottom: 120px;
+    max-width: 1920px;
+}
+
+.advantage-items {
+    display: flex;
+    justify-content: space-between;
+}
+
+.advantage-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 215px;
+    height: 94px;
+    transition: 0.5s;
+}
+
+.advantage-number {
+    text-align: center;
+    border-radius: 50%;
+    background-color: rgb(130, 19, 40);
+    width: 70px;
+    height: 70px;
+    transition: 0.5s;
+}
+
+.advantage-number span {
+    position: relative;
+    top: 15px;
+    font-size: 60px;
+    font-family: "Gilroy", sans-serif;
+    color: rgb(255 255 255);
+}
+
+
+.advantage-item:hover span {
+    cursor: pointer;
+    color: rgb(130, 19, 40);
+}
+
+.advantage-item:hover .advantage-number {
+    background-color: #eba8b1;
+}
+
+.advantage-main {
+    margin-top: 13px;
+    margin-bottom: 19px;
+    font-size: 20px;
+    font-family: "Myriad Pro", sans-serif;
+    color: rgb(51, 25, 7);
+}
+
+.advantage-text {
+    font-size: 15px;
+    font-family: "Myriad Pro", sans-serif;
+    color: rgb(51, 25, 7);
+}
+
+.testimonials {
+    background-color: #eba8b1;
+    padding: 121px 15px 120px 15px;
+}
+
+.testimonials__container {
+
+    justify-content: space-between;
+}
+
+.testimonials-main h1 {
+    text-align: center;
+    font-size: 45px;
+    font-family: "Myriad Pro", sans-serif;
+    color: rgb(255, 255, 255);
+    margin-bottom: 143px;
+
+}
+
+.testimonials-items {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.testimonials-item {
+
+    border: 2px solid #ffffff;
+    border-radius: 20px;
+    width: 259px;
+    height: 225px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.testimonials-item:hover img {
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+
+.testimonials-images {
+    position: relative;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    bottom: 57px;
+    width: 258px;
+    height: 119px;
+
+}
+
+.testimonials-images img {
+    transition-duration: 0.5s;
+}
+
+.testimonials-item-text {
+    position: relative;
+    display: flex;
+    bottom: 25px;
+    font-size: 18px;
+    font-family: "Myriad Pro", sans-serif;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    justify-content: center;
+
+
+}
+
+.testimonials-item-text-mini {
+    position: relative;
+    display: flex;
+    top: 15px;
+    left: 15px;
+    font-size: 15px;
+    font-family: "Myriad Pro", sans-serif;
+    color: rgb(255, 255, 255);
+    text-align: left;
+    flex-direction: column;
+    line-height: 1.6;
+
+}
+
+.testimonials__button {
+    display: flex;
+    position: relative;
+    left: 105px;
+    bottom: 37px;
+    font-size: 16px;
+    font-family: "Gilroy", sans-serif;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    width: 130px;
+    height: 50px;
+    padding: 15px 30px;
+
+}
+
+.order {
+    background-color: #ffefef;
+    padding: 97px 15px 120px 15px;
+}
+
+.order__container {
+    justify-content: space-between;
+    display: flex;
+}
+
+.order-image {
+    display: flex;
+    flex-direction: column-reverse;
+    padding-right: 170px;
+}
+
+.order-image img {
+
+}
+
+.order-main {
+    display: flex;
+    flex-direction: column;
+    padding-right: 170px;
+}
+
+.order-main-text h1 {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    justify-content: center;
+    font-size: 45px;
+    font-family: "Tavolga", sans-serif;
+    color: rgb(51, 25, 7);
+    line-height: 1.222;
+    margin-top: 97px;
+}
+
+.order-main-text span {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    font-size: 18px;
+    font-family: "Gilroy", sans-serif;
+    color: rgb(51, 25, 7);
+    line-height: 1.556;
+    width: 420.1px;
+    height: 44.875px;
+    margin-top: 45px;
+}
+
+.order-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.order-form h3 {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    font-size: 18px;
+    font-family: "Gilroy", sans-serif;
+    color: rgb(18, 10, 6);
+    font-weight: bold;
+    margin-bottom: 25px;
+    margin-top: 45px;
+}
+
+.order-form span {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    font-size: 18px;
+    font-family: "Gilroy", sans-serif;
+    color: rgb(18, 10, 6);
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-top: 25px;
+}
+
+.order-input {
+    text-align: left;
+    border-color: rgb(130, 19, 40);
+    border-style: solid;
+    border-radius: 30px;
+    width: 293px;
+    height: 59px;
+    margin-bottom: 15px;
+    background-color: #ffefef;
+}
+
+.order-input::placeholder {
+    font-size: 15px;
+    font-family: "Gilroy", sans-serif;
+    color: rgb(118, 12, 34);
+    font-weight: bold;
+    text-align: left;
+    padding-left: 15px;
+}
+
+.order__button {
+    display: flex;
+    justify-content: center;
+    width: 295px;
+    height: 60px;
+}
+
+.order-animation {
+    display: flex;
+    position: relative;
+}
+
+.order-animation-one {
+    position: relative;
+    top: 240px;
+    right: 1155px;
+    animation-name: animation-one;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+
+
+}
+
+@keyframes  animation-one{
+    0%{
+        transform: translate(0,-30px);
+    }
+
+    100%{
+        transform: translate(0, 0);
+    }
+}
+
+.order-animation-two {
+    position: relative;
+    top: 607px;
+    right: 267px;
+    animation-name: animation-two;
+    animation-duration:1.4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+}
+
+@keyframes  animation-two{
+    0%{
+        transform: translate(0,-30px);
+    }
+
+    100%{
+        transform: translate(0, 0);
+    }
+}
+
+.footer {
+    background-color: #c0707c;
+    padding: 73px 15px 63px 15px;
+}
+
+.footer__container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer__logo {
+    flex-direction: column;
+    align-items: start;
+}
+
+.footer__logo span {
+    font-size: 12px;
+    font-family: "Myriad Pro", sans-serif;
+    color: rgb(227, 172, 180);
+    text-align: left;
+    margin-top: 19px;
+}
+
+.footer-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-center img {
+    width: 35px;
+    height: 35px;
+}
+
+.footer-center span {
+    margin-top: 15px;
+    font-size: 16px;
+    font-family: "Myriad Pro", sans-serif;
+    color: rgb(255, 255, 255);
+}
+
+.footer__number {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    font-family: "Gilroy", sans-serif;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+.footer-end {
+    display: flex;
+    position: relative;
+}
+
+.footer-present {
+    width: 90px;
+    height: 90px;
+    display: flex;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    border-radius: 50%;
+    background-color: rgb(130, 19, 40);
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-present img {
+    width: 53px;
+    height: 52px;
+}
+
+.footer-text {
+    width: 172px;
+    height: 64px;
+    display: none;
+    position: fixed;
+    bottom: 15px;
+    right: 120px;
+    font-size: 15px;
+    font-family: "Myriad Pro", sans-serif;
+    color: rgb(119, 10, 29);
+    line-height: 1.333;
+    text-align: left;
+    border-width: 2px;
+    border-color: rgb(119, 10, 29);
+    border-style: solid;
+    border-radius: 10px;
+    background-color: rgb(254, 239, 238);
+    align-items: center;
+}
+
+.footer-text span {
+    padding: 16px 22px 15px 10px;
+}
+
+.footer-present:hover.footer-text{
+    display: flex;
+}
+
+
+
+
+
+
+
+
